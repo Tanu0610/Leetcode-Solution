@@ -214,6 +214,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Tanu0610/Leetcode-Solution/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Tanu0610/Leetcode-Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Tanu0610/Leetcode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Tanu0610/Leetcode-Solution/tree/master/1201-ugly-number-iii) |
@@ -606,4 +607,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Tanu0610/Leetcode-Solution/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Tanu0610/Leetcode-Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
